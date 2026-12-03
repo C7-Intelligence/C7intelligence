@@ -43,9 +43,9 @@ assets/
 
 ## Design System (distinct from siblings)
 
-- **Fonts:** Archivo (headings, buttons, labels; wide `font-stretch:110%` on h1/h2 to echo the CYBER7GROUP wordmark), IBM Plex Sans (body). Fraunces/Manrope/Fira Code were dropped on 2026-11-05 because the serif-display look read as AI-generated.
+- **Fonts:** Red Hat Display (headings, buttons, labels) + Red Hat Text (body), chosen by the owner on 2026-12-03 from three mockups. Earlier stacks were dropped for looking AI-generated: Fraunces/Manrope/Fira Code (2026-11-05), then wide Archivo + IBM Plex Sans (2026-12-03). No stretched/expanded headings.
 - **Palette (CSS variables in `:root`), taken from the Cyber7 shield logo:** `--accent` #bf3f2f brick red (logo red is #c04030; hover `--accent-ink` #962f23), silver-grey neutrals (`--bg` #fafaf9, `--bg-2` #f1f1ef, `--line` #e1e1de, `--muted` #73737a), near-black `--ink` #1c1c1e, charcoal `--dark` #1e1e21 for the assistant card and contact panel. **No purple/violet anywhere** — the owner replaced it on 2026-11-05 because it looked AI-generated and did not match the logo.
-- **Feel (2026-11 redesign):** plain, sharp, corporate. White background, one accent (the logo red), thin rules instead of boxed cards, 3–4px corners, a 3px red bar on the header, a short red rule above each h2, the parent Cyber7 Group logo in the footer. No gradients, no serif display type, no icon tiles, no check-mark rows, no "// labels", no pill buttons. Owner asked for the site not to look AI-generated; keep it that way.
+- **Feel (2026-11 redesign):** plain, sharp, corporate. White background, one accent (the logo red), thin rules instead of boxed cards, 3–4px corners, a 3px red bar on the header, the parent Cyber7 Group logo in the footer. Headings in sentence case (no "Title Case: With Colons" H1s); no decorative rule above each heading; the logo text is not all caps. No gradients, no serif display type, no icon tiles, no check-mark rows, no "// labels", no pill buttons. Owner asked for the site not to look AI-generated; keep it that way.
 
 ## Page Sections (in order)
 
@@ -94,7 +94,7 @@ SEO: every page has a meta description, canonical, Open Graph/Twitter tags, and 
 ## Conventions for Edits
 
 - Put all styling in `assets/site.css`; never inline a page-specific `<style>` block. Reuse existing components before adding new ones.
-- Keep the logo-red / silver / charcoal palette and the Archivo + IBM Plex Sans type stack (see Design System).
+- Keep the logo-red / silver / charcoal palette and the Red Hat Display + Red Hat Text type stack (see Design System).
 - Keep total page weight low; compress any added media (<1MB per asset).
 - Footer must keep the Cyber7 Group identity sentence and logo. Do not add LinkedIn or sibling-site links unless the owner asks.
 - Keep copy anti-hype: no "revolutionary," no "cutting-edge," no unverifiable claims.
