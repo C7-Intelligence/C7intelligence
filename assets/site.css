@@ -66,8 +66,12 @@ nav.wrap{display:flex;align-items:center;justify-content:space-between;height:68
 .hero h1 span{color:var(--accent);}
 .hero .lead{font-size:18px;line-height:1.6;color:var(--ink-2);max-width:500px;margin-bottom:30px;}
 .btnrow{display:flex;gap:12px;flex-wrap:wrap;}
-.facts{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);font-weight:500;letter-spacing:0.02em;}
-.facts span+span::before{content:"\00a0\00a0\00b7\00a0\00a0";color:var(--accent);}
+.facts{display:flex;gap:0;margin:36px 0 0;max-width:520px;}
+.facts div{flex:1;padding:0 20px;border-left:1px solid var(--line);}
+.facts div:first-child{padding-left:0;border-left:0;}
+.facts dt{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:700;font-size:22px;line-height:1.1;color:var(--ink);letter-spacing:-0.01em;}
+.facts dd{margin:4px 0 0;font-size:14px;color:var(--muted);line-height:1.35;}
+@media (max-width:420px){.facts div{padding:0 12px;}.facts dt{font-size:19px;}.facts dd{font-size:13px;}}
 
 /* assistant card */
 .card{background:var(--dark);color:#e4e4e6;border-radius:4px;box-shadow:0 24px 60px rgba(22,22,24,0.2);overflow:hidden;font-size:14px;}
