@@ -1,23 +1,25 @@
 # C7 Intelligence
-> C7 Intelligence is the AI and custom software company in Cyber7 Group. It builds automations and applications that run in production.
+> C7 Intelligence is the AI practice of Cyber7 Group, a managed IT, cybersecurity and AI company headquartered in Louisville, Kentucky, serving businesses nationwide.
 
-C7 Intelligence connects AI to business systems, builds company knowledge assistants, ships custom software and dashboards, and automates repetitive work. It also does AI readiness and advisory. The site says security is built with the Cyber7 managed IT and cybersecurity teams.
+C7 Intelligence provides AI consulting, AI automation and AI assistants for businesses nationwide, delivered mostly remotely. It automates accounts payable and receivable, connects QuickBooks to other systems, builds dashboards and CRMs, and sets up company handbook assistants on Claude and Microsoft 365 assistants with security controls in place.
 
-## How an engagement starts
-- Free 30-minute workflow review.
-- A working demo in about two weeks.
-- Path on the site: Discover, Demo, Build, Scale.
-- Remote meetings and screen shares. Clients nationwide.
+## How an engagement works
+- Free 30-minute workflow review
+- Working demo in about two weeks
+- Fixed quote before any paid work starts
+- Build, then ongoing support
 
-## Tools named on the site
-- Azure AI Foundry, OpenAI, Claude, Azure AI Search, SharePoint, Microsoft 365, QuickBooks, Power Automate.
-
-## Parent
-- Cyber7 Group: https://cyber7group.com/
-- Phone: 502-473-5020
+## Security
+- Business AI services that don't train on client data
+- Access follows existing permissions; activity is logged; a person approves important actions
 
 ## Pages
-- https://c7intelligence.io/
-- https://c7intelligence.io/ai-integration.html
-- https://c7intelligence.io/workflow-automation.html
-- https://c7intelligence.io/knowledge-assistants.html
+- https://c7intelligence.io/ : overview of services
+- https://c7intelligence.io/accounting-firms/ : AI consulting and automation for accounting and CPA firms
+- https://c7intelligence.io/security/ : how client data is protected
+- https://c7intelligence.io/faq/ : common questions
+
+## Contact
+- info@c7intelligence.io, 502-473-5020
+- 312 S Fourth St, Ste 700, Louisville, KY 40202
+- Parent company: Cyber7 Group, https://cyber7group.com/
