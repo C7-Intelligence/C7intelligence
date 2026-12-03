@@ -25,6 +25,7 @@ The three DBA sites are intentionally **visually distinct**. This site must NOT 
 
 ```
 index.html                      # homepage (overview of services; acts as the AI "hub")
+who-we-help/index.html          # examples by type of business; links to industry pages
 accounting-firms/index.html     # AI consulting & automation for accounting/CPA firms
 security/index.html             # how client data is protected; AI readiness
 faq/index.html                  # grouped FAQ (visible headings, FAQPage schema)
@@ -48,14 +49,14 @@ assets/
 
 ## Page Sections (in order)
 
-1. Header/nav (sticky, blurred), the same on every page — shield + "C7 Intelligence", links (What we do / Accounting firms / Security / FAQ), "Get a free review" button; below 900px a `<details>` hamburger menu. Keep it to 6 items or fewer.
+1. Header/nav (sticky, blurred), the same on every page — shield + "C7 Intelligence", links (What we do / Who we help / Security / FAQ), "Get a free review" button; below 900px a `<details>` hamburger menu. Keep it to 6 items or fewer.
 2. Hero — "Your team's busywork, handled." + two-sentence lead + primary/secondary buttons + three check-mark facts (free review, demo in ~2 weeks, nationwide). Right: dark "C7 assistant · example" card styled as a chat (question bubble, four result rows that fade in, before/after panel: 2 days of data entry → done by 7am). CSS-only animation; reduced-motion shows the final state.
 3. What we can do for you (`#offers`) — 8 cards in a 4-column grid: AP, AR, QuickBooks & system integrations, dashboards & reporting, company handbook assistant, Microsoft 365 assistant, quotes/proposals/emails, CRM build-outs. Footer line points custom-software requests to #contact.
 4. How it works (`#how`) — 3 numbered steps: free review (30 min) → working demo (~2 weeks) → build and support (scope-dependent)
 5. Why work with us (`#why`) — 3 columns: security built in (Cyber7 Group), works with what you have, straight answers
 6. FAQ (`#faq`) — 5 `<details>` questions, first open by default
 7. Contact (`#contact`) — dark panel: email button (subject pre-filled "Free workflow review"), phone, Louisville office address
-8. Footer, the same on every page — brand, the identity sentence ("C7 Intelligence is the AI practice of Cyber7 Group, a managed IT, cybersecurity and AI company headquartered in Louisville, Kentucky, serving businesses nationwide."), small Cyber7 Group logo, site links, contact + address. No LinkedIn, no sibling cross-links.
+8. Footer, the same on every page — brand, the identity sentence ("C7 Intelligence is the AI practice of Cyber7 Group, a managed IT, cybersecurity and AI company serving businesses of every size and industry nationwide."), small Cyber7 Group logo, site links, contact + address. No LinkedIn, no sibling cross-links.
 
 Inner pages (`/accounting-firms/`, `/security/`, `/faq/`) follow the brief's template: crumbs, H1 naming service + audience, one-sentence answer that names "C7 Intelligence, the AI practice of Cyber7 Group", primary button "Book a free 30-minute workflow review" (top and bottom), then sections reusing the homepage components (ruled `.offers` list, `.steps.five`, `.prose`, `.plain-list`, FAQ accordion), contact panel, footer.
 
@@ -64,7 +65,7 @@ Inner pages (`/accounting-firms/`, `/security/`, `/faq/`) follow the brief's tem
 Source: the owner's Claude Doc "Cyber7 Group Website Brief: AI Visibility". Decisions made 2026-12-03:
 - Build on **c7intelligence.io**, not cyber7group.com/ai/. Pages are written so they can move there later (the owner has not confirmed the move; it would also need Cloudflare redirect rules, since GitHub Pages can't send 301s).
 - **No pricing page and no prices**, overriding the brief. Copy says "fixed quote after the free review."
-- Phase 1 shipped: homepage updates, `/accounting-firms/`, `/security/`, `/faq/`, robots/sitemap/llms.txt, JSON-LD on every page.
+- Phase 1 shipped: homepage updates, `/who-we-help/`, `/accounting-firms/`, `/security/`, `/faq/`, robots/sitemap/llms.txt, JSON-LD on every page.
 - Phase 2 (not built): automation, assistants, managed AI, consulting/readiness, manufacturing, how we work, service area pages; then replace Jason's three answer pages with redirects to their matching new pages.
 - Waiting on the owner: founding year, states where clients are, team/About details, case studies or quotes with permission, LinkedIn/Google Business/Clutch/G2 links for `sameAs`. Never invent any of these.
 
@@ -75,7 +76,8 @@ SEO: every page has a meta description, canonical, Open Graph/Twitter tags, and 
 ## Key Content Facts
 
 - **Phone:** 502-473-5020
-- **Service area:** Nationwide, mostly remote; headquartered in Louisville, KY (the address is on the site since 2026-10-08). Never name Charlotte or any other client city.
+- **Service area:** Nationwide, mostly remote. Owner (2026-12-03): keep the focus nationwide and don't emphasize location. The Louisville address appears ONLY in the footer and the JSON-LD `address`; never in headlines, body copy, FAQs or the identity sentence. Never name Charlotte or any other client city.
+- **Audience:** every size and industry. Owner (2026-12-03): don't let one industry dominate. "Who we help" is in the nav; industry pages (e.g. `/accounting-firms/`) are linked from it and the footer, never the main nav.
 - **Customers:** not niche — any size, any industry
 - **Primary CTA:** free 30-minute workflow review (owner-approved offer) — used in nav, hero, examples card, process step 1, FAQ, and contact panel
 - **Timeline claim:** working demo in ~2 weeks for most projects; full build depends on scope. No pricing on site (quoted per project)

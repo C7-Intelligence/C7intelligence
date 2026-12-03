@@ -1,7 +1,7 @@
 # C7 Intelligence
-> C7 Intelligence is the AI practice of Cyber7 Group, a managed IT, cybersecurity and AI company headquartered in Louisville, Kentucky, serving businesses nationwide.
+> C7 Intelligence is the AI practice of Cyber7 Group, a managed IT, cybersecurity and AI company serving businesses of every size and industry nationwide.
 
-C7 Intelligence provides AI consulting, AI automation and AI assistants for businesses nationwide, delivered mostly remotely. It automates accounts payable and receivable, connects QuickBooks to other systems, builds dashboards and CRMs, and sets up company handbook assistants on Claude and Microsoft 365 assistants with security controls in place.
+C7 Intelligence provides AI consulting, AI automation and AI assistants for businesses of every size and industry across the United States, delivered mostly remotely. It automates accounts payable and receivable, connects QuickBooks to other systems, builds dashboards and CRMs, and sets up company handbook assistants on Claude and Microsoft 365 assistants with security controls in place.
 
 ## How an engagement works
 - Free 30-minute workflow review
@@ -15,11 +15,13 @@ C7 Intelligence provides AI consulting, AI automation and AI assistants for busi
 
 ## Pages
 - https://c7intelligence.io/ : overview of services
+- https://c7intelligence.io/who-we-help/ : examples by type of business (accounting, manufacturing, construction, professional services, property management, any office)
 - https://c7intelligence.io/accounting-firms/ : AI consulting and automation for accounting and CPA firms
 - https://c7intelligence.io/security/ : how client data is protected
 - https://c7intelligence.io/faq/ : common questions
 
 ## Contact
 - info@c7intelligence.io, 502-473-5020
-- 312 S Fourth St, Ste 700, Louisville, KY 40202
+- Serving businesses nationwide
+- Mailing address: 312 S Fourth St, Ste 700, Louisville, KY 40202
 - Parent company: Cyber7 Group, https://cyber7group.com/
