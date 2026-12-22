@@ -29,7 +29,7 @@ who-we-help/index.html          # examples by type of business; links to industr
 accounting-firms/index.html     # AI consulting & automation for accounting/CPA firms
 security/index.html             # how client data is protected; AI readiness
 faq/index.html                  # grouped FAQ (visible headings, FAQPage schema)
-harmony/index.html              # video demos of Harmony, the EHR and patient app built for J Harmony
+harmony/index.html              # video demos of Harmony, the EHR and patient app built for a client
 ai-integration.html, knowledge-assistants.html, workflow-automation.html
                                 # Jason's 2026-10-08 answer pages (own dark styling); Phase 2 replaces them
 robots.txt, sitemap.xml, llms.txt
@@ -40,7 +40,7 @@ assets/
   c7group-logo-dark.png         # full parent logo, 800px original
   c7group-logo-sm.png           # 168px copy used in the footer
   favicon.png                   # 64px shield favicon
-  harmony-staff.mp4, harmony-patient.mp4            # demo videos (720p, 15fps, no audio, under 1MB each)
+  harmony-staff.mp4, harmony-patient.mp4            # demo videos (720p, 15fps, AI voiceover, about 1.1 and 1.4MB)
   harmony-staff-poster.jpg, harmony-patient-poster.jpg  # their poster frames
 ```
 
@@ -92,7 +92,7 @@ SEO: every page has a meta description, canonical, Open Graph/Twitter tags, and 
 ## Known Issues / TODO
 
 - No case studies yet — a case-study section can be added once shippable references exist (mirror the Infrastructure site's pattern if desired, restyled to this design).
-- Harmony demo videos (added 2026-12-22): `/harmony/` and the homepage `#work` section show two silent, captioned demos of the EHR and patient app built for J Harmony. Rules: Harmony is in-house software for one practice and is never offered for sale, so copy presents it only as an example of custom work; the videos show a fictional patient and made-up data and each one carries a line saying so; no claim that it is in use with real patients. Videos use `preload="none"` with a poster so they add nothing to page weight until played. The source recordings (1080p) live outside this repo.
+- Harmony demo videos (added 2026-12-22): `/harmony/` and the homepage `#work` section show two captioned demos, with a voiceover reading the captions, of the EHR and patient app. Rules (owner, 2026-12-22): say it was built for a client without naming the client in the copy (the J Harmony brand is visible in the videos), and say we can build the same system for other practices; do not say it is not for sale. The videos show a fictional patient and made-up data and each one carries a line saying so; no claim that it is in use with real patients. Videos use `preload="none"` with a poster so they add nothing to page weight until played; with the voiceover they run a little over the 1MB-per-asset guideline, which the owner's request for audio outweighs. The source recordings (1080p) live outside this repo.
 - Consider a DBA-specific shield color variant if per-brand marks are created.
 
 ## Conventions for Edits
