@@ -203,3 +203,16 @@ footer .col h4{margin:0 0 10px;font-size:12px;letter-spacing:0.08em;text-transfo
 .faq-jump a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line);}
 .faq-jump a:hover{color:var(--accent);border-color:var(--accent);}
 footer .about{max-width:340px;margin-top:6px;line-height:1.55;}
+
+/* ---------- demo videos ---------- */
+.demo{display:grid;grid-template-columns:1.35fr 0.65fr;gap:48px;align-items:center;}
+.demo.phone{grid-template-columns:320px 1fr;gap:64px;}
+@media (max-width:900px){.demo,.demo.phone{grid-template-columns:1fr;gap:28px;}}
+.video-frame{background:var(--dark);border-radius:4px;overflow:hidden;box-shadow:0 24px 60px rgba(22,22,24,0.2);}
+.video-frame video{display:block;width:100%;height:auto;}
+.demo.phone .video-frame{max-width:320px;width:100%;margin:0 auto;}
+.demo-text h2{margin-bottom:14px;}
+.demo-text h3{font-size:19px;margin-bottom:10px;}
+.demo-text p{font-size:17px;color:var(--ink-2);margin-bottom:14px;}
+.demo-text .plain-list li{font-size:16px;padding:13px 0;}
+.demo-note{font-size:14px;color:var(--muted);margin-top:14px;}

@@ -29,6 +29,7 @@ who-we-help/index.html          # examples by type of business; links to industr
 accounting-firms/index.html     # AI consulting & automation for accounting/CPA firms
 security/index.html             # how client data is protected; AI readiness
 faq/index.html                  # grouped FAQ (visible headings, FAQPage schema)
+harmony/index.html              # video demos of Harmony, the EHR and patient app built for J Harmony
 ai-integration.html, knowledge-assistants.html, workflow-automation.html
                                 # Jason's 2026-10-08 answer pages (own dark styling); Phase 2 replaces them
 robots.txt, sitemap.xml, llms.txt
@@ -39,6 +40,8 @@ assets/
   c7group-logo-dark.png         # full parent logo, 800px original
   c7group-logo-sm.png           # 168px copy used in the footer
   favicon.png                   # 64px shield favicon
+  harmony-staff.mp4, harmony-patient.mp4            # demo videos (720p, 15fps, no audio, under 1MB each)
+  harmony-staff-poster.jpg, harmony-patient-poster.jpg  # their poster frames
 ```
 
 ## Design System (distinct from siblings)
@@ -52,6 +55,7 @@ assets/
 1. Header/nav (sticky, blurred), the same on every page — shield + "C7 Intelligence", links (What we do / Who we help / Security / FAQ), "Get a free review" button; below 900px a `<details>` hamburger menu. Keep it to 6 items or fewer.
 2. Hero — "Your team's busywork, handled." + two-sentence lead + primary/secondary buttons + three check-mark facts (free review, demo in ~2 weeks, nationwide). Right: dark "C7 assistant · example" card styled as a chat (question bubble, four result rows that fade in, before/after panel: 2 days of data entry → done by 7am). CSS-only animation; reduced-motion shows the final state.
 3. What we can do for you (`#offers`) — 8 cards in a 4-column grid: AP, AR, QuickBooks & system integrations, dashboards & reporting, company handbook assistant, Microsoft 365 assistant, quotes/proposals/emails, CRM build-outs. Footer line points custom-software requests to #contact.
+3a. See something we built (`#work`) — the Harmony staff demo video beside a short description, linking to `/harmony/`. Added 2026-12-22.
 4. How it works (`#how`) — 3 numbered steps: free review (30 min) → working demo (~2 weeks) → build and support (scope-dependent)
 5. Why work with us (`#why`) — 3 columns: security built in (Cyber7 Group), works with what you have, straight answers
 6. FAQ (`#faq`) — 5 `<details>` questions, first open by default
@@ -88,7 +92,7 @@ SEO: every page has a meta description, canonical, Open Graph/Twitter tags, and 
 ## Known Issues / TODO
 
 - No case studies yet — a case-study section can be added once shippable references exist (mirror the Infrastructure site's pattern if desired, restyled to this design).
-- No imagery/video — terminal card serves as the hero visual. Real product screenshots could be added later.
+- Harmony demo videos (added 2026-12-22): `/harmony/` and the homepage `#work` section show two silent, captioned demos of the EHR and patient app built for J Harmony. Rules: Harmony is in-house software for one practice and is never offered for sale, so copy presents it only as an example of custom work; the videos show a fictional patient and made-up data and each one carries a line saying so; no claim that it is in use with real patients. Videos use `preload="none"` with a poster so they add nothing to page weight until played. The source recordings (1080p) live outside this repo.
 - Consider a DBA-specific shield color variant if per-brand marks are created.
 
 ## Conventions for Edits
