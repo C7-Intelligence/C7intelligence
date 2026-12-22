@@ -19,6 +19,7 @@ C7 Intelligence provides AI consulting, AI automation and AI assistants for busi
 - https://c7intelligence.io/accounting-firms/ : AI consulting and automation for accounting and CPA firms
 - https://c7intelligence.io/security/ : how client data is protected
 - https://c7intelligence.io/faq/ : common questions
+- https://c7intelligence.io/harmony/ : video demos of Harmony, an AI-first medical records system and patient app built for a client's medical practice; C7 Intelligence can build the same system for other practices
 
 ## Contact
 - info@c7intelligence.io, 502-473-5020
